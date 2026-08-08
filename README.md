@@ -1,93 +1,54 @@
-# HR Employee Attrition Analysis | PostgreSQL
+## HR Employee Attrition Analysis Project
 
-Análisis de rotación de personal realizado con `PostgreSQL` sobre el dataset `WA_Fn-UseC_-HR-Employee-Attrition.csv`.
+Employee turnover analysis focused on identifying talent loss patterns and factors associated with resignation, using PostgreSQL and Power BI. 
 
-## Objetivo
+## Project Overview
 
-Identificar los principales factores asociados a la renuncia de empleados y detectar los segmentos con mayor riesgo de rotación para orientar acciones de retención.
+This project analyzes employee data to better understand turnover behavior within an organization. 
+The goal is to detect risk signal and generate actionable insights to support talent retention decesions. 
 
-## Dataset
+## Objective
 
-- Fuente: `WA_Fn-UseC_-HR-Employee-Attrition.csv`
-- Registros: `1,470`
-- Variables: `35`
+- Explre the main factors related to employee attrition.
+- Identify segments with higher resignation risk. 
+- Translate findings into business recommendations. 
 
-## Herramientas
+## Tools Used
 
 - PostgreSQL
-- SQL
-- Análisis exploratorio de datos
+- Power BI 
+- Exploratory Data Analysis
 
-## Preguntas de negocio
+## Repository Contents
 
-1. ¿Cuál es la rotación general de la empresa?
-2. ¿Qué áreas y roles concentran más renuncias?
-3. ¿Qué variables están más asociadas a la salida de empleados?
-4. ¿Qué patrones ayudan a priorizar acciones de retención?
+- SQL analysis queries
+- Results and findings
+- Project documentation
 
-## Hallazgos principales
+## Dataset 
 
-### 1. Rotación general en zona de alerta
+The analysis was built from an HR dataset containing employee information, job-related attributes, and employment status. 
 
-- La rotación total supera el rango de mercado esperado `10% - 15%`.
-- Se registraron `237` salidas, lo que implica un impacto operativo y financiero relevante.
+## Analysis Approach
 
-### 2. Segmentos con mayor riesgo
+The project focused on answering questions such as: 
 
-- `Sales` presenta la tasa de rotación más alta por departamento.
-- `Sales Representative` es el rol más crítico en rotación relativa.
-- `Sales Executive` concentra el mayor volumen de bajas dentro del área de ventas.
-- En `Research & Development`, `Laboratory Technician` destaca como foco puntual de riesgo.
+- What is the overall attrition rate?
+- Which variables are most associated with resignation?
+- Which departaments or roles present the highest riks?
+- What actions can help retain talent?
 
-### 3. Salario y rotación
+## Key findings
 
-- Existe una relación inversa clara entre nivel salarial y rotación.
-- Los empleados con salario bajo muestran una tasa de salida mucho mayor que los niveles altos.
-- Este patrón sugiere revisar compensación, sobre todo en roles de entrada.
+The main findinngs were organized through multiple SQL quieres to identify turnover patterns by department, role, salary, tenure, overtime, businees travel, and other relevant factors. 
 
-### 4. Antigüedad y retención
+## Conclusion
 
-- La rotación es mucho mayor en los primeros años de permanencia.
-- El tramo de `0-1 años` concentra la mayor fuga de talento.
-- Los empleados con más antigüedad muestran mayor estabilidad.
+This project shows how PostgreSQL and Power BI can turn HR data into useful insights for talent managment, retention, and decision-making. 
 
-### 5. Horas extra como factor crítico
+## Autor 
+**Jimmy Ramírez**
+Data Analyst
 
-- `OverTime` es el factor más fuerte asociado a la renuncia.
-- Su efecto se intensifica cuando se combina con baja satisfacción, mal balance vida-trabajo y viajes de trabajo.
-- Reducir la sobrecarga aparece como la palanca más inmediata de retención.
 
-### 6. Viajes de trabajo y rotación
 
-- Los empleados que viajan por trabajo presentan mayor rotación que quienes no viajan.
-- La combinación `BusinessTravel + OverTime` amplifica el riesgo, especialmente en quienes viajan con frecuencia.
-
-### 7. Factores más asociados a la renuncia
-
-Top 5 asociaciones por correlación:
-
-1. `OverTime = Yes`
-2. `MaritalStatus = Single`
-3. `TotalWorkingYears`
-4. `JobLevel`
-5. `YearsInCurrentRole`
-
-## Recomendaciones
-
-1. Reducir horas extra como prioridad principal.
-2. Intervenir en roles y áreas críticas con mayor rotación.
-3. Reforzar onboarding, compensación inicial y seguimiento temprano.
-
-## Conclusión
-
-El análisis muestra que la rotación no depende de una sola variable, sino de la combinación de sobrecarga laboral, antigüedad, nivel del puesto, salario y tipo de rol. La prioridad estratégica debe centrarse en controlar el `OverTime` y atacar los segmentos con mayor exposición al riesgo.
-
-## Nota metodológica
-
-- `Attrition` fue tratado como variable binaria para análisis de correlación.
-- Las asociaciones observadas no implican causalidad.
-- El análisis se basa únicamente en el dataset proporcionado.
-
-## Autor
-
-Portafolio de análisis de datos enfocado en `People Analytics` y rotación de personal.
