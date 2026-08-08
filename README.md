@@ -49,6 +49,9 @@ This project shows how PostgreSQL and Power BI can turn HR data into useful insi
 ## Data Visualization
 View the dashboard online 🔗[PowerBI](https://app.powerbi.com/view?r=eyJrIjoiYzZlYWRiZmYtMTkyMi00N2RmLThmYTQtMTZiNGE3MzliNmE5IiwidCI6IjI1MGY3NmU3LTYxMDUtNDJlMy04MmQwLWJlN2M0NjBhZWE1OSIsImMiOjR9)
 
+## Power BI Table
+<img width="1160" height="537" alt="image" src="https://github.com/user-attachments/assets/1caf1af6-5ba7-4da4-be2a-65168a68f736" />
+
 ## Autor 
 **Jimmy Ramírez**
 Data Analyst
