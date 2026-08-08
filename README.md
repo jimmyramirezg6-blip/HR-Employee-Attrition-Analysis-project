@@ -46,6 +46,9 @@ The main findinngs were organized through multiple SQL quieres to identify turno
 
 This project shows how PostgreSQL and Power BI can turn HR data into useful insights for talent managment, retention, and decision-making. 
 
+## Data Visualization
+View the dashboard online 🔗[PowerBI](https://app.powerbi.com/view?r=eyJrIjoiYzZlYWRiZmYtMTkyMi00N2RmLThmYTQtMTZiNGE3MzliNmE5IiwidCI6IjI1MGY3NmU3LTYxMDUtNDJlMy04MmQwLWJlN2M0NjBhZWE1OSIsImMiOjR9)
+
 ## Autor 
 **Jimmy Ramírez**
 Data Analyst
