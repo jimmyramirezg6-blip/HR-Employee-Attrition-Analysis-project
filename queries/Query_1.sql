@@ -1,4 +1,4 @@
--- Employee retention and turnover rate
+-- Employee retention and turnover rate 
 SELECT 
 	-- Total Employees 
 	COUNT(*) AS employees,
